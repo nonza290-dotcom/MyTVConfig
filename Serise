@@ -1,36 +1,46 @@
 {
-  "title": "Sword & Silence",
-  "type": "series",
-  "episodes": [
+  "name": "123hd",
+  "author": "",
+  "image": "",
+  "url": "",
+  "stations": [
+  
     {
-      "title": "Sword & Silence EP 1",
-      "episode": 1,
-      "url": "https://www.123-hdc.com/sword-silence"
-    },
-    {
-      "title": "Sword & Silence EP 2",
-      "episode": 2,
-      "url": "https://www.123-hdc.com/sword-silence-ep-2"
-    },
-    {
-      "title": "Sword & Silence EP 3",
-      "episode": 3,
-      "url": "https://www.123-hdc.com/sword-silence-ep-3"
-    },
-    {
-      "title": "Sword & Silence EP 4",
-      "episode": 4,
-      "url": "https://www.123-hdc.com/sword-silence-ep-4"
-    },
-    {
-      "title": "Sword & Silence EP 5",
-      "episode": 5,
-      "url": "https://www.123-hdc.com/sword-silence-ep-5"
-    },
-    {
-      "title": "Sword & Silence EP 6",
-      "episode": 6,
-      "url": "https://www.123-hdc.com/sword-silence-ep-6"
+      "name": "Sword & Silence",
+      "image": "",
+      "url": "https://www.123-hdc.com/sword-silence",
+      "episodes": [
+        {
+          "name": "Sword & Silence EP 1",
+          "episode": 1,
+          "url": "https://www.123-hdc.com/sword-silence"
+        },
+        {
+          "name": "Sword & Silence EP 2",
+          "episode": 2,
+          "url": "https://www.123-hdc.com/sword-silence-ep-2"
+        },
+        {
+          "name": "Sword & Silence EP 3",
+          "episode": 3,
+          "url": "https://www.123-hdc.com/sword-silence-ep-3"
+        },
+        {
+          "name": "Sword & Silence EP 4",
+          "episode": 4,
+          "url": "https://www.123-hdc.com/sword-silence-ep-4"
+        },
+        {
+          "name": "Sword & Silence EP 5",
+          "episode": 5,
+          "url": "https://www.123-hdc.com/sword-silence-ep-5"
+        },
+        {
+          "name": "Sword & Silence EP 6",
+          "episode": 6,
+          "url": "https://www.123-hdc.com/sword-silence-ep-6"
+        }
+      ]
     }
   ]
 }
